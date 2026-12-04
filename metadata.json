@@ -1,0 +1,6 @@
+{
+  "name": "CoreWatch",
+  "description": "Real-time hardware usage and system performance monitor with native Windows telemetry agent support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
